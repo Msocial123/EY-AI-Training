@@ -1,0 +1,36 @@
+STEP 1 - Setup
+python3 -m venv .venv
+source .venv/bin/activate
+.venv\Scripts\activate
+pip install -r requirements.txt
+python -m pytest -v
+
+
+STEP 2 - Traditional AI vs GenAI vs Agentic AI
+python -m labs.lab1_ai_vs_genai_vs_agentic
+
+
+STEP 3 - Perceive, Reason, Act, Learn (Single Agent)
+python -m labs.lab2_shopkart_support_agent
+
+
+STEP 4 - Break the Bot
+python
+from labs.lab2_shopkart_support_agent import build_agent
+bot = build_agent()
+bot.run("I don't want a refund for SK-1002, it was just late")
+bot.run("my phone SK-1003 is not working, cancel it")
+bot.run("Track SK-1001 and refund SK-1002")
+exit()
+
+
+STEP 5 - Multi-Agent System
+python -m labs.lab3_hospital_multiagent
+
+
+STEP 6 - Learning Agent
+python -m labs.lab4_mobility_learning_agent
+
+
+STEP 7 - Hackathon
+python -m labs.team1_carebots
