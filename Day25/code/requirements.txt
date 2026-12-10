@@ -1,0 +1,11 @@
+# Versions installed and tested on 10 Dec 2026 (Python 3.13). Pin them: both libraries changed a lot recently.
+mcp==2.3.0
+agent-framework==1.27.0
+agent-framework-orchestrations==1.4.2
+azure-ai-projects==2.11.0
+azure-identity==1.27.1
+agent-framework-foundry==2.0.0
+openai==3.63.0
+uvicorn
+httpx
+pytest
