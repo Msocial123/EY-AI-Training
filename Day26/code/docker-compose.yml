@@ -1,0 +1,9 @@
+# Redis for local development:   docker compose up -d redis      then   export REDIS_URL=redis://localhost:6379/0
+services:
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+    command: ["redis-server", "--appendonly", "yes"]     # AOF persistence: events survive a Redis restart
+    volumes: ["redisdata:/data"]
+volumes:
+  redisdata:
